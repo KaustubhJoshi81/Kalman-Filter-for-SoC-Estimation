@@ -1,1 +1,0 @@
-bool Is_Initialized(volatile bool fault_flag);
